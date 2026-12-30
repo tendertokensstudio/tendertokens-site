@@ -594,6 +594,8 @@ body.lb-open { overflow: hidden; }
 .footer .handle { font-family: var(--label); font-size: 1.2rem; color: var(--marker-blue); margin: 10px 0 6px; }
 .footer .tag { font-family: var(--hand); font-size: 1.5rem; color: var(--moss); }
 .footer .small { font-family: var(--body); font-size: .85rem; color: var(--ink-soft); margin-top: 22px; opacity: .8; }
+.footer .credit { margin-top: 6px; }
+.footer .credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
 /* ============================================================
    Confetti scrap pieces
